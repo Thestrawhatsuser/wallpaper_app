@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:wallpaper_guru/views/screens/category.dart';
-import 'package:wallpaper_guru/views/screens/home.dart';
+import 'views/screens/home.dart';
+import 'views/screens/category.dart';
 
 void main() {
   runApp(const MyApp());
@@ -8,15 +8,16 @@ void main() {
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Wallpaper Guru',
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      home:  HomeScreen(),
+      home: const HomeScreen(),
     );
   }
 }
-
